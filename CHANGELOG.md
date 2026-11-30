@@ -2,6 +2,16 @@
 
 All notable changes to Shipwright releases are documented here.
 
+## 0.7.1 — 2026-11-29
+
+- **Before you update: your projects, tabs and command history may start fresh.** Shipwright no longer uses Warp's shared data folder on macOS. Earlier versions kept this data there if macOS allowed it, and 0.7.1 doesn't import it. If yours did, Shipwright will open without it. Updating doesn't delete the old data: it stays in `~/Library/Group Containers/2BBY89MBSN.dev.warp`, so don't delete that folder if you want to keep it. Your code and your Claude Code and Codex session files aren't stored there.
+- **New Memory saver.** Idle Claude Code agents in background tabs go to sleep to free memory: after 1 hour, or after 5 minutes if the tab uses more than 2 GB. If your Mac runs low on memory, the longest-idle one goes to sleep first. Open a sleeping tab to resume its session. Agents that are busy or have unread results aren't put to sleep automatically. An agent whose own process passes 6 GB is paused, even mid-turn, until you continue it. Change the limits or turn them off on the Usage page. You can also sleep or pause an agent yourself from the Usage page, the tab's right-click menu or the command palette.
+- **Simpler collapsed sidebar.** Each project is now a single icon. Hover over it to see its tabs.
+- **New look for menus.** Right-click menus, dropdowns and pickers now share one style, with rounded corners and clearer highlights.
+- You can resize the window by dragging its edges again.
+
+**Download:** `Shipwright-0.7.1.dmg` (macOS, Apple Silicon only) from the release assets below. This release is for Mac only. For Windows (alpha), use [0.6.3](https://github.com/RRCummins/shipwright/releases/tag/v0.6.3).
+
 ## 0.6.3 — 2026-10-14
 
 - **Cmd and Option arrows work in Claude Code's prompt.** Cmd+←/→ jumps to the start or end of the line, Option+←/→ moves by word, Option+Backspace deletes a word, Cmd+Backspace deletes to the start of the line and Cmd+Delete to the end. Before, Cmd+← moved one character and the rest did nothing. Vim, less and other full-screen apps still get the raw keys.
