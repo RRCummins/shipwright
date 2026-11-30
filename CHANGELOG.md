@@ -2,6 +2,17 @@
 
 All notable changes to Shipwright releases are documented here.
 
+## 0.7.2 — 2026-11-30
+
+- **Import projects and command history from older versions.** Up to 0.6.3, Shipwright may have kept its data in Warp's shared folder on macOS, which 0.7.1 stopped using. If you've used Shipwright on this Mac before, a popup now offers to import that data. It can't check the folder before you say yes, so it may ask even if there's nothing to import.
+  - **Yes** copies the data. **Quit and reopen Shipwright to finish the import.** macOS may ask you to allow access to the folder. If access is blocked, the popup tells you which setting to change and lets you try again.
+  - **Later** asks again the next time Shipwright opens.
+  - **No** doesn't ask again, and leaves the old data where it is.
+- **What's included:** projects and command history. Windows and tabs aren't imported. Anything already in Shipwright stays as it is, and the original files aren't changed. History is still limited to 10,000 commands, so the oldest imported ones are left out if there isn't room.
+- **Updating from 0.6.3 or earlier?** Your projects, tabs and command history may be missing when Shipwright first opens. The old data isn't deleted by the update. Don't delete `~/Library/Group Containers/2BBY89MBSN.dev.warp` if you want to keep or import it.
+
+**Download:** `Shipwright-0.7.2.dmg` (macOS, Apple Silicon only) from the release assets below. This release is for Mac only. For Windows (alpha), use [0.6.3](https://github.com/RRCummins/shipwright/releases/tag/v0.6.3).
+
 ## 0.7.1 — 2026-11-29
 
 - **Before you update: your projects, tabs and command history may start fresh.** Shipwright no longer uses Warp's shared data folder on macOS. Earlier versions kept this data there if macOS allowed it, and 0.7.1 doesn't import it. If yours did, Shipwright will open without it. Updating doesn't delete the old data: it stays in `~/Library/Group Containers/2BBY89MBSN.dev.warp`, so don't delete that folder if you want to keep it. Your code and your Claude Code and Codex session files aren't stored there.
