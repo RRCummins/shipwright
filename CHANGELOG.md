@@ -2,6 +2,16 @@
 
 All notable changes to Shipwright releases are documented here.
 
+## 0.7.3 — 2026-12-05
+
+- **Sleeping tabs keep their names.** When Memory saver put an agent to sleep, or an agent quit, its tab could lose the agent's title and show something like `..4:~/Developer/Projects` instead. Tabs now keep the agent's last title. A tab that has already lost its name gets it back once you resume its agent and send a prompt.
+- **Sleep all idle agents.** A new moon button left of search in the sidebar puts every idle agent to sleep at once, in every window. It's also in the command palette. Agents that are working, asking you something or holding an unread result stay awake. The toast then offers "Sleep them too", which puts those to sleep as well, interrupting whatever they were doing.
+- **Agents come back asleep after you quit.** Quitting Shipwright still ends your agents, but now their tabs come back asleep, with their names, and each one resumes its session when you open its tab. The tab you had open resumes right away. Quit with Cmd-Q: closing the window first closes its tabs. You can turn this off on the Usage page's Memory saver card. The quit warning no longer counts agents waiting at their prompt as running processes.
+- **New Dark mode icon.** The appearance button shows a half-filled circle in Dark mode, since the moon now means an agent is asleep.
+- The Usage page's "Sleep N" now skips unread results, so they keep their place in the Inbox.
+
+**Download:** `Shipwright-0.7.3.dmg` (macOS, Apple Silicon only) from the release assets below. This release is for Mac only. For Windows (alpha), use [0.6.3](https://github.com/RRCummins/shipwright/releases/tag/v0.6.3).
+
 ## 0.7.2 — 2026-11-30
 
 - **Import projects and command history from older versions.** Up to 0.6.3, Shipwright may have kept its data in Warp's shared folder on macOS, which 0.7.1 stopped using. If you've used Shipwright on this Mac before, a popup now offers to import that data. It can't check the folder before you say yes, so it may ask even if there's nothing to import.
