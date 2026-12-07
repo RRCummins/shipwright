@@ -2,6 +2,16 @@
 
 All notable changes to Shipwright releases are documented here.
 
+## 0.7.4 — 2026-12-06
+
+- **Focus on one project.** Click a project's name in the sidebar to see just that project: a "Projects / name" header with its branch and folder, its Inbox and its tabs, and a short list of your other projects below, with the ones that need you first. Focusing a project also opens one of its tabs, preferring one that needs you, and never wakes a sleeping agent to do it. Switch to another project's tab and the focus follows. Click "Projects" to see every project again. Projects no longer collapse.
+- **Bigger project names** in the sidebar, each with a count of the tabs that need you.
+- **A header above the terminal.** It shows the project and tab, the agent's status, the git branch, and a ⋯ button with the tab's menu. Click the project name to focus that project.
+- **Agents can use Shipwright's tools.** Shipwright adds itself to Claude Code and Codex as an MCP server named `shipwright`. Agents can then turn Sail on and off, so the computer stays awake through long work, put idle agents to sleep, and put themselves to sleep when they finish (ask yours to "go to sleep when you're done"). To remove it, run `claude mcp remove shipwright -s user`, or delete `[mcp_servers.shipwright]` from `~/.codex/config.toml`. Shipwright won't add it back.
+- **Windows (alpha) is back.** This is the first Windows build since 0.6.3. It's built from the same code as the Mac app, so it also gets the changes from 0.7.1 to 0.7.3 that aren't specific to the Mac. It's still an alpha and isn't code-signed, so Windows may warn you before it runs.
+
+**Download:** `Shipwright-0.7.4.dmg` (macOS, Apple Silicon only) or `Shipwright-0.7.4-windows-x64-setup.exe` (Windows x64, alpha) from the release assets below. A portable `Shipwright-0.7.4-windows-x64.zip` is there too.
+
 ## 0.7.3 — 2026-12-05
 
 - **Sleeping tabs keep their names.** When Memory saver put an agent to sleep, or an agent quit, its tab could lose the agent's title and show something like `..4:~/Developer/Projects` instead. Tabs now keep the agent's last title. A tab that has already lost its name gets it back once you resume its agent and send a prompt.
