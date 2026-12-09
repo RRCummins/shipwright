@@ -2,6 +2,25 @@
 
 All notable changes to Shipwright releases are documented here.
 
+## 0.7.5 — 2026-12-09
+
+- **Chat mode for Claude Code (Beta).** See a Claude Code session as a conversation instead of a terminal. Claude's replies are formatted text, code blocks have a copy button, and you type prompts in a box at the bottom. Claude keeps running in the terminal underneath. When Claude asks to run a command or edit a file, a card shows the command or the diff, with Allow and Deny. When it needs another kind of answer, such as a question, a plan or a slash menu, the terminal opens below the conversation. Chat mode is off by default. Turn it on from any Claude tab's ⋯ menu, or in Settings (search for "chat mode"). The one switch applies to every Claude tab. It doesn't work with Codex yet.
+- **Claude's steps, folded.** Each command or edit becomes one short row:
+  - A command shows what Claude said it was doing, with the command itself underneath.
+  - An edit shows the file and how many lines were added and removed.
+  - Steps that failed, were denied or were stopped say so.
+  - Click a row to open it. A command shows in full, with its last lines of output. "Show all" brings up the rest.
+  - An edit opens as a diff with line numbers and the unchanged lines around it. Added lines are green and removed lines are rose, with the changed words marked.
+- **Everything Claude Code shows, in the chat.** The conversation also shows:
+  - Claude's short notes on what it's doing between steps.
+  - Messages you send while Claude is working.
+  - The advisor's reviews.
+  - Recaps written while you were away, and compaction notices.
+
+  While Claude works, the status line shows how long the turn has run, how many tokens Claude has written and how long it last thought, like Claude Code's spinner. A finished turn says how long it took and when it ended.
+
+**Download:** `Shipwright-0.7.5.dmg` (macOS, Apple Silicon only) from the release assets below. This release is for Mac only. For Windows (alpha), use [0.7.4](https://github.com/RRCummins/shipwright/releases/tag/v0.7.4).
+
 ## 0.7.4 — 2026-12-06
 
 - **Focus on one project.** Click a project's name in the sidebar to see just that project: a "Projects / name" header with its branch and folder, its Inbox and its tabs, and a short list of your other projects below, with the ones that need you first. Focusing a project also opens one of its tabs, preferring one that needs you, and never wakes a sleeping agent to do it. Switch to another project's tab and the focus follows. Click "Projects" to see every project again. Projects no longer collapse.
