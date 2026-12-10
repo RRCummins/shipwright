@@ -2,6 +2,19 @@
 
 All notable changes to Shipwright releases are documented here.
 
+## 0.7.6 — 2026-12-10
+
+- **Claude's steps, one line each.** Chat mode (Beta) now lists Claude's steps as it works. Each step gets one line, with a mark for how it went and how long it took. Reads and searches in a row share a line. A failed command shows its exit code and the first line of its error. The step that's running stays open; a running command says its output is in the terminal, with a link there. The last 25 steps show, with a link above them to the earlier ones.
+- **Choose how steps show.** A Claude tab's ⋯ menu now offers Folded (the rows from 0.7.5), Step by step (the new default) or Every step open.
+- **Background commands.** When Claude runs a command in the background, the status line shows it with its running time until it finishes, even after Claude's turn ends. Open its step to see the last lines of its output.
+- **Errors and messages in the chat.** API errors, such as "Your computer went to sleep mid-response", show as red cards. Messages from other Claude sessions and reports from subagents show as "From …" cards.
+- **Chat | Terminal switch.** The header above a running Claude tab now has a switch between chat and the terminal. Like the ⋯ menu's Chat mode, it applies to every Claude tab.
+- **Images and files in the message box.** Paste a screenshot, or drop PNG, JPEG, GIF or WebP files on chat mode. They wait above your message, and Claude gets them when you send. Other files go in as `@` mentions, which Claude reads itself. A paste of 10 lines or more becomes a "Pasted text" chip; click it to edit the text in the box. Claude can't read HEIC images, so those are turned away with a note.
+- **No import popup at launch.** To import projects and command history from older versions, go to Settings › Privacy › Import older data.
+- **New icons** in the sidebar and menus, with an anchor for Sail.
+
+**Download:** `Shipwright-0.7.6.dmg` (macOS, Apple Silicon only) from the release assets below. This release is for Mac only. For Windows (alpha), use [0.7.4](https://github.com/RRCummins/shipwright/releases/tag/v0.7.4).
+
 ## 0.7.5 — 2026-12-09
 
 - **Chat mode for Claude Code (Beta).** See a Claude Code session as a conversation instead of a terminal. Claude's replies are formatted text, code blocks have a copy button, and you type prompts in a box at the bottom. Claude keeps running in the terminal underneath. When Claude asks to run a command or edit a file, a card shows the command or the diff, with Allow and Deny. When it needs another kind of answer, such as a question, a plan or a slash menu, the terminal opens below the conversation. Chat mode is off by default. Turn it on from any Claude tab's ⋯ menu, or in Settings (search for "chat mode"). The one switch applies to every Claude tab. It doesn't work with Codex yet.
