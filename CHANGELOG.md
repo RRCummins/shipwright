@@ -2,6 +2,12 @@
 
 All notable changes to Shipwright releases are documented here.
 
+## 0.7.7 — 2026-12-11
+
+- **Chat mode uses the whole pane.** The conversation and the message box now fill the pane's width, with an even margin on each side, instead of a narrow centered column with wide empty space around it. Your own messages stay a comfortable width on the right.
+
+**Download:** `Shipwright-0.7.7.dmg` (macOS, Apple Silicon only) from the release assets below. This release is for Mac only. For Windows (alpha), use [0.7.4](https://github.com/RRCummins/shipwright/releases/tag/v0.7.4).
+
 ## 0.7.6 — 2026-12-10
 
 - **Claude's steps, one line each.** Chat mode (Beta) now lists Claude's steps as it works. Each step gets one line, with a mark for how it went and how long it took. Reads and searches in a row share a line. A failed command shows its exit code and the first line of its error. The step that's running stays open; a running command says its output is in the terminal, with a link there. The last 25 steps show, with a link above them to the earlier ones.
